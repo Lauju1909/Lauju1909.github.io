@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Lauju1909 – Alle barrierefreien Projekte &amp; Downloads</title>
-  <meta name="description" content="Übersicht aller öffentlichen barrierefreien Programme, Android-Apps, Web-Apps und Spiele-Mods von Lauju1909 mit direkten Downloads und Installationsanleitungen.">
+  <meta name="description" content="Übersicht aller öffentlichen barrierefreien Programme für Windows, Linux, Android und Web von Lauju1909.">
   <style>
 :root {
   --bg: #0d1117;
@@ -21,6 +21,8 @@
   --green-hover: #2ea043;
   --purple-bg: #8957e5;
   --purple-hover: #a371f7;
+  --linux-bg: #b85d00;
+  --linux-hover: #d97706;
   --focus: #ffd166;
 }
 @media (prefers-color-scheme: light) {
@@ -39,6 +41,8 @@
     --green-hover: #116329;
     --purple-bg: #8250df;
     --purple-hover: #6639ba;
+    --linux-bg: #9a3412;
+    --linux-hover: #c2410c;
     --focus: #bf8700;
   }
 }
@@ -70,7 +74,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 a { color: var(--accent); }
 a:hover { color: var(--accent-hover); }
 .container {
-  max-width: 1040px;
+  max-width: 1080px;
   margin: 0 auto;
   padding: 1.5rem 1.25rem 3rem;
 }
@@ -109,14 +113,14 @@ h3 { font-size: 1.15rem; margin: 1.1rem 0 0.4rem; }
 .btn-row {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.75rem;
+  gap: 0.65rem;
   margin: 1rem 0;
 }
 .btn {
   display: inline-flex;
   align-items: center;
-  gap: 0.45rem;
-  padding: 0.7rem 1.15rem;
+  gap: 0.4rem;
+  padding: 0.65rem 1.05rem;
   border-radius: 8px;
   font-weight: 600;
   text-decoration: none;
@@ -128,6 +132,8 @@ h3 { font-size: 1.15rem; margin: 1.1rem 0 0.4rem; }
 .btn:hover { background: var(--border); color: var(--text); }
 .btn-primary { background: var(--primary-bg); border-color: var(--primary-bg); color: #fff; }
 .btn-primary:hover { background: var(--primary-hover); color: #fff; }
+.btn-linux { background: var(--linux-bg); border-color: var(--linux-bg); color: #fff; }
+.btn-linux:hover { background: var(--linux-hover); color: #fff; }
 .btn-android { background: var(--green-bg); border-color: var(--green-bg); color: #fff; }
 .btn-android:hover { background: var(--green-hover); color: #fff; }
 .btn-web { background: var(--purple-bg); border-color: var(--purple-bg); color: #fff; }
@@ -142,7 +148,7 @@ h3 { font-size: 1.15rem; margin: 1.1rem 0 0.4rem; }
 }
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
   gap: 1rem;
 }
 .filter-bar {
@@ -182,7 +188,7 @@ footer.site-footer {
   <header class="site-header">
     <div class="container">
       <h1>Lauju1909 – Projekt-Übersicht</h1>
-      <p>Alle 24 öffentlichen barrierefreien Programme, Android-Apps, Web-Varianten und Spiele-Mods an einem Ort – jeweils mit aktueller Download-Version, GitHub-Link und Installationsanleitung für Windows &amp; Android.</p>
+      <p>Alle 18 barrierefreien Projekte gebündelt für <strong>Windows, Linux, Android &amp; Web</strong> – jeweils mit aktueller Download-Version, GitHub-Link und Installationsanleitung.</p>
       <div class="btn-row">
         <a class="btn btn-android" href="https://lauju1909.github.io/fdroid-repo/">📱 Anleitung: Paketquelle (F-Droid) hinzufügen &amp; Apps installieren</a>
         <a class="btn btn-web" href="https://lauju1909.github.io/vokabel-web/">🌐 Vokabel-Web-Portal</a>
@@ -199,6 +205,7 @@ footer.site-footer {
         <select id="platform-filter" aria-label="Nach Plattform filtern">
           <option value="all">Alle Plattformen</option>
           <option value="Windows">Windows</option>
+          <option value="Linux">Linux</option>
           <option value="Android">Android</option>
           <option value="Web">Web-Variante</option>
         </select>
@@ -212,226 +219,154 @@ footer.site-footer {
         </select>
       </div>
       <p id="filter-count" aria-live="polite" style="color:var(--muted); font-size:0.95rem;">
-        Angezeigt: 24 von 24 Projekten
+        Angezeigt: 18 von 18 Projekten
       </p>
     </section>
 
     <section class="grid" aria-label="Projektliste">
       
-        <article class="card project-card" data-category="Finanzen &amp; Alltag" data-platforms="Windows,Linux,Web,Android-Partner" data-search="barrierefreies haushaltsbuch (windows, linux &amp; web) vollständig barrierefreies haushaltsbuch mit nvda/screenreader-unterstützung, offline-tresor, kategorien, flexiblen zeiträumen und feedback-zentrale. barrierefreiefinanzapp">
-          <h3><a href="https://lauju1909.github.io/BarrierefreieFinanzApp/projekt.html">Barrierefreies Haushaltsbuch (Windows, Linux &amp; Web)</a></h3>
-          <div class="badges"><span class="badge">Windows</span><span class="badge">Linux</span><span class="badge">Web</span><span class="badge">Android-Partner</span><span class="badge">Finanzen &amp; Alltag</span></div>
-          <p>Vollständig barrierefreies Haushaltsbuch mit NVDA/Screenreader-Unterstützung, Offline-Tresor, Kategorien, flexiblen Zeiträumen und Feedback-Zentrale.</p>
-          <p class="version-line" data-repo-ver="BarrierefreieFinanzApp" style="font-size:0.9rem; color:var(--muted);"></p>
+        <article class="card project-card" data-category="Schule &amp; Bildung" data-platforms="Windows,Linux,Android" data-search="barrierefreies webuntis (windows, linux &amp; android) vollständig barrierefreier stundenplan- und vertretungsplan-client für webuntis unter windows, linux und android (nvda- &amp; talkback-optimiert). barrierefreieswebuntis">
+          <h3><a href="https://lauju1909.github.io/BarrierefreiesWebUntis/">Barrierefreies WebUntis (Windows, Linux &amp; Android)</a></h3>
+          <div class="badges"><span class="badge">Windows</span><span class="badge">Linux</span><span class="badge">Android</span><span class="badge">Schule &amp; Bildung</span></div>
+          <p>Vollständig barrierefreier Stundenplan- und Vertretungsplan-Client für WebUntis unter Windows, Linux und Android (NVDA- &amp; TalkBack-optimiert).</p>
           <div class="btn-row">
-            <a class="btn btn-primary" href="https://lauju1909.github.io/BarrierefreieFinanzApp/projekt.html">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn js-latest-dl" data-repo="BarrierefreieFinanzApp" href="https://github.com/Lauju1909/BarrierefreieFinanzApp/releases/latest">⬇ Neueste Version</a><a class="btn btn-web" href="https://lauju1909.github.io/BarrierefreieFinanzApp/">🌐 Web-Variante</a><a class="btn btn-android" href="https://lauju1909.github.io/BarrierefreieFinanzApp-Android/">📱 Android-Version</a><a class="btn" href="https://github.com/Lauju1909/BarrierefreieFinanzApp">🐙 GitHub</a>
+            <a class="btn btn-primary" href="https://lauju1909.github.io/BarrierefreiesWebUntis/">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn js-latest-dl" data-repo="BarrierefreiesWebUntis" data-keywords="[&quot;Barrierefreies_WebUntis.exe&quot;]" href="https://github.com/Lauju1909/BarrierefreiesWebUntis/releases/latest">💻 Windows</a><a class="btn btn-linux js-latest-dl" data-repo="BarrierefreiesWebUntis" data-keywords="[&quot;Barrierefreies_WebUntis-Linux&quot;]" href="https://github.com/Lauju1909/BarrierefreiesWebUntis/releases/latest">🐧 Linux</a><a class="btn btn-android js-latest-dl" data-repo="BarrierefreierStundenplanLWL-Android" data-keywords="[&quot;Barrierefreies_WebUntis&quot;, &quot;app-release.apk&quot;]" href="https://github.com/Lauju1909/BarrierefreierStundenplanLWL-Android/releases/latest">📱 Android</a><a class="btn" href="https://github.com/Lauju1909/BarrierefreiesWebUntis">🐙 GitHub</a>
           </div>
         </article>
-        <article class="card project-card" data-category="Finanzen &amp; Alltag" data-platforms="Android,Web,Windows-Partner" data-search="barrierefreies haushaltsbuch (android) barrierefreies haushaltsbuch für android mit talkback-optimierung und lokalem offline-tresor. barrierefreiefinanzapp-android">
-          <h3><a href="https://lauju1909.github.io/BarrierefreieFinanzApp-Android/">Barrierefreies Haushaltsbuch (Android)</a></h3>
-          <div class="badges"><span class="badge">Android</span><span class="badge">Web</span><span class="badge">Windows-Partner</span><span class="badge">Finanzen &amp; Alltag</span></div>
-          <p>Barrierefreies Haushaltsbuch für Android mit TalkBack-Optimierung und lokalem Offline-Tresor.</p>
-          <p class="version-line" data-repo-ver="BarrierefreieFinanzApp-Android" style="font-size:0.9rem; color:var(--muted);"></p>
+        <article class="card project-card" data-category="Finanzen &amp; Alltag" data-platforms="Windows,Linux,Android,Web" data-search="barrierefreies haushaltsbuch (windows, linux, android &amp; web) vollständig barrierefreies haushaltsbuch mit nvda- &amp; talkback-unterstützung, offline-tresor, kategorien, flexiblen zeiträumen und web-app. barrierefreiefinanzapp">
+          <h3><a href="https://lauju1909.github.io/BarrierefreieFinanzApp/projekt.html">Barrierefreies Haushaltsbuch (Windows, Linux, Android &amp; Web)</a></h3>
+          <div class="badges"><span class="badge">Windows</span><span class="badge">Linux</span><span class="badge">Android</span><span class="badge">Web</span><span class="badge">Finanzen &amp; Alltag</span></div>
+          <p>Vollständig barrierefreies Haushaltsbuch mit NVDA- &amp; TalkBack-Unterstützung, Offline-Tresor, Kategorien, flexiblen Zeiträumen und Web-App.</p>
           <div class="btn-row">
-            <a class="btn btn-primary" href="https://lauju1909.github.io/BarrierefreieFinanzApp-Android/">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn js-latest-dl" data-repo="BarrierefreieFinanzApp-Android" href="https://github.com/Lauju1909/BarrierefreieFinanzApp-Android/releases/latest">⬇ Neueste Version</a><a class="btn btn-web" href="https://lauju1909.github.io/BarrierefreieFinanzApp/">🌐 Web-Variante</a><a class="btn btn-android" href="https://lauju1909.github.io/fdroid-repo/">📱 F-Droid</a><a class="btn" href="https://github.com/Lauju1909/BarrierefreieFinanzApp-Android">🐙 GitHub</a>
+            <a class="btn btn-primary" href="https://lauju1909.github.io/BarrierefreieFinanzApp/projekt.html">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn js-latest-dl" data-repo="BarrierefreieFinanzApp" data-keywords="[&quot;Haushaltsbuch.exe&quot;]" href="https://github.com/Lauju1909/BarrierefreieFinanzApp/releases/latest">💻 Windows</a><a class="btn btn-linux js-latest-dl" data-repo="BarrierefreieFinanzApp" data-keywords="[&quot;Haushaltsbuch-Linux&quot;]" href="https://github.com/Lauju1909/BarrierefreieFinanzApp/releases/latest">🐧 Linux</a><a class="btn btn-android js-latest-dl" data-repo="BarrierefreieFinanzApp-Android" data-keywords="[&quot;Haushaltsbuch_Barrierefrei&quot;, &quot;app-release.apk&quot;]" href="https://github.com/Lauju1909/BarrierefreieFinanzApp-Android/releases/latest">📱 Android</a><a class="btn btn-web" href="https://lauju1909.github.io/BarrierefreieFinanzApp/">🌐 Web</a><a class="btn" href="https://github.com/Lauju1909/BarrierefreieFinanzApp">🐙 GitHub</a>
           </div>
         </article>
-        <article class="card project-card" data-category="Schule &amp; Bildung" data-platforms="Windows,Linux,Android-Partner" data-search="barrierefreies webuntis (windows &amp; linux) vollständig zugänglicher stundenplan- und vertretungsplan-client für webuntis unter windows &amp; linux (nvda/screenreader-optimiert). barrierefreieswebuntis">
-          <h3><a href="https://lauju1909.github.io/BarrierefreiesWebUntis/">Barrierefreies WebUntis (Windows &amp; Linux)</a></h3>
-          <div class="badges"><span class="badge">Windows</span><span class="badge">Linux</span><span class="badge">Android-Partner</span><span class="badge">Schule &amp; Bildung</span></div>
-          <p>Vollständig zugänglicher Stundenplan- und Vertretungsplan-Client für WebUntis unter Windows &amp; Linux (NVDA/Screenreader-optimiert).</p>
-          <p class="version-line" data-repo-ver="BarrierefreiesWebUntis" style="font-size:0.9rem; color:var(--muted);"></p>
+        <article class="card project-card" data-category="Schule &amp; Bildung" data-platforms="Windows,Linux,Android,Web" data-search="vokabelstar (windows, linux, android &amp; web) barrierefreier vokabeltrainer im duolingo-stil für windows, linux, android und direkt im browser (nvda- &amp; talkback-optimiert). vokabelstar">
+          <h3><a href="https://lauju1909.github.io/VokabelStar/">VokabelStar (Windows, Linux, Android &amp; Web)</a></h3>
+          <div class="badges"><span class="badge">Windows</span><span class="badge">Linux</span><span class="badge">Android</span><span class="badge">Web</span><span class="badge">Schule &amp; Bildung</span></div>
+          <p>Barrierefreier Vokabeltrainer im Duolingo-Stil für Windows, Linux, Android und direkt im Browser (NVDA- &amp; TalkBack-optimiert).</p>
           <div class="btn-row">
-            <a class="btn btn-primary" href="https://lauju1909.github.io/BarrierefreiesWebUntis/">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn js-latest-dl" data-repo="BarrierefreiesWebUntis" href="https://github.com/Lauju1909/BarrierefreiesWebUntis/releases/latest">⬇ Neueste Version</a><a class="btn btn-android" href="https://lauju1909.github.io/BarrierefreierStundenplanLWL-Android/">📱 Android-Version</a><a class="btn" href="https://github.com/Lauju1909/BarrierefreiesWebUntis">🐙 GitHub</a>
+            <a class="btn btn-primary" href="https://lauju1909.github.io/VokabelStar/">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn js-latest-dl" data-repo="VokabelStar" data-keywords="[&quot;VokabelStar.exe&quot;]" href="https://github.com/Lauju1909/VokabelStar/releases/latest">💻 Windows</a><a class="btn btn-linux js-latest-dl" data-repo="VokabelStar" data-keywords="[&quot;VokabelStar-Linux&quot;]" href="https://github.com/Lauju1909/VokabelStar/releases/latest">🐧 Linux</a><a class="btn btn-android js-latest-dl" data-repo="VokabelStar-Android" data-keywords="[&quot;VokabelStar&quot;, &quot;app-release.apk&quot;]" href="https://github.com/Lauju1909/VokabelStar-Android/releases/latest">📱 Android</a><a class="btn btn-web" href="https://lauju1909.github.io/vokabel-web/vokabelstar.html">🌐 Web</a><a class="btn" href="https://github.com/Lauju1909/VokabelStar">🐙 GitHub</a>
           </div>
         </article>
-        <article class="card project-card" data-category="Schule &amp; Bildung" data-platforms="Android,Windows-Partner" data-search="barrierefreies webuntis / stundenplan lwl (android) talkback-optimierte android-app für webuntis-stundenpläne und vertretungen (inkl. lwl soest). barrierefreierstundenplanlwl-android">
-          <h3><a href="https://lauju1909.github.io/BarrierefreierStundenplanLWL-Android/">Barrierefreies WebUntis / Stundenplan LWL (Android)</a></h3>
-          <div class="badges"><span class="badge">Android</span><span class="badge">Windows-Partner</span><span class="badge">Schule &amp; Bildung</span></div>
-          <p>TalkBack-optimierte Android-App für WebUntis-Stundenpläne und Vertretungen (inkl. LWL Soest).</p>
-          <p class="version-line" data-repo-ver="BarrierefreierStundenplanLWL-Android" style="font-size:0.9rem; color:var(--muted);"></p>
+        <article class="card project-card" data-category="Schule &amp; Bildung" data-platforms="Windows,Linux,Android,Web" data-search="lernplatform (windows, linux, android &amp; web) barrierefreier schriftlicher vokabel- und begriffstrainer für windows, linux, android und web (nvda- &amp; talkback-optimiert). lernplatform">
+          <h3><a href="https://lauju1909.github.io/Lernplatform/">Lernplatform (Windows, Linux, Android &amp; Web)</a></h3>
+          <div class="badges"><span class="badge">Windows</span><span class="badge">Linux</span><span class="badge">Android</span><span class="badge">Web</span><span class="badge">Schule &amp; Bildung</span></div>
+          <p>Barrierefreier schriftlicher Vokabel- und Begriffstrainer für Windows, Linux, Android und Web (NVDA- &amp; TalkBack-optimiert).</p>
           <div class="btn-row">
-            <a class="btn btn-primary" href="https://lauju1909.github.io/BarrierefreierStundenplanLWL-Android/">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn js-latest-dl" data-repo="BarrierefreierStundenplanLWL-Android" href="https://github.com/Lauju1909/BarrierefreierStundenplanLWL-Android/releases/latest">⬇ Neueste Version</a><a class="btn btn-android" href="https://lauju1909.github.io/fdroid-repo/">📱 F-Droid</a><a class="btn" href="https://github.com/Lauju1909/BarrierefreierStundenplanLWL-Android">🐙 GitHub</a>
+            <a class="btn btn-primary" href="https://lauju1909.github.io/Lernplatform/">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn js-latest-dl" data-repo="Lernplatform" data-keywords="[&quot;Lernplatform.exe&quot;]" href="https://github.com/Lauju1909/Lernplatform/releases/latest">💻 Windows</a><a class="btn btn-linux js-latest-dl" data-repo="Lernplatform" data-keywords="[&quot;Lernplatform-Linux&quot;]" href="https://github.com/Lauju1909/Lernplatform/releases/latest">🐧 Linux</a><a class="btn btn-android js-latest-dl" data-repo="Lernplatform-Android" data-keywords="[&quot;Lernplatform_Android&quot;, &quot;app-release.apk&quot;]" href="https://github.com/Lauju1909/Lernplatform-Android/releases/latest">📱 Android</a><a class="btn btn-web" href="https://lauju1909.github.io/vokabel-web/lernplattform.html">🌐 Web</a><a class="btn" href="https://github.com/Lauju1909/Lernplatform">🐙 GitHub</a>
           </div>
         </article>
-        <article class="card project-card" data-category="Finanzen &amp; Alltag" data-platforms="Android" data-search="lwl speiseplan (android) barrierefreie android-app für die lwl mensa-speisepläne (soest) – ohne anmeldung und talkback-optimiert. lwl-speiseplan-android">
-          <h3><a href="https://lauju1909.github.io/LWL-Speiseplan-Android/">LWL Speiseplan (Android)</a></h3>
-          <div class="badges"><span class="badge">Android</span><span class="badge">Finanzen &amp; Alltag</span></div>
-          <p>Barrierefreie Android-App für die LWL Mensa-Speisepläne (Soest) – ohne Anmeldung und TalkBack-optimiert.</p>
-          <p class="version-line" data-repo-ver="LWL-Speiseplan-Android" style="font-size:0.9rem; color:var(--muted);"></p>
+        <article class="card project-card" data-category="Spiele &amp; Mods" data-platforms="Windows,Linux,Android" data-search="audio studio tycoon (windows, linux &amp; android) 100 % barrierefreie spieleentwickler-simulation für blinde und sehbehinderte spieler unter windows, linux und android. audio-studio-tycoon">
+          <h3><a href="https://lauju1909.github.io/Audio-Studio-Tycoon/">Audio Studio Tycoon (Windows, Linux &amp; Android)</a></h3>
+          <div class="badges"><span class="badge">Windows</span><span class="badge">Linux</span><span class="badge">Android</span><span class="badge">Spiele &amp; Mods</span></div>
+          <p>100 % barrierefreie Spieleentwickler-Simulation für blinde und sehbehinderte Spieler unter Windows, Linux und Android.</p>
           <div class="btn-row">
-            <a class="btn btn-primary" href="https://lauju1909.github.io/LWL-Speiseplan-Android/">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn js-latest-dl" data-repo="LWL-Speiseplan-Android" href="https://github.com/Lauju1909/LWL-Speiseplan-Android/releases/latest">⬇ Neueste Version</a><a class="btn btn-android" href="https://lauju1909.github.io/fdroid-repo/">📱 F-Droid</a><a class="btn" href="https://github.com/Lauju1909/LWL-Speiseplan-Android">🐙 GitHub</a>
+            <a class="btn btn-primary" href="https://lauju1909.github.io/Audio-Studio-Tycoon/">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn js-latest-dl" data-repo="Audio-Studio-Tycoon" data-keywords="[&quot;Audio_Studio_Tycoon&quot;, &quot;.exe&quot;, &quot;.zip&quot;]" href="https://github.com/Lauju1909/Audio-Studio-Tycoon/releases/latest">💻 Windows</a><a class="btn btn-linux" href="https://lauju1909.github.io/Audio-Studio-Tycoon/#linux-install">🐧 Linux</a><a class="btn btn-android js-latest-dl" data-repo="Audio-Studio-Tycoon-Android" data-keywords="[&quot;Audio_Studio_Tycoon&quot;, &quot;app-release.apk&quot;]" href="https://github.com/Lauju1909/Audio-Studio-Tycoon-Android/releases/latest">📱 Android</a><a class="btn" href="https://github.com/Lauju1909/Audio-Studio-Tycoon">🐙 GitHub</a>
           </div>
         </article>
-        <article class="card project-card" data-category="Gesundheit &amp; Alltag" data-platforms="Android" data-search="nutricheck (android) barrierefreie, 100 % kostenlose android-ernährungs-app mit zutaten-prüfung, ballaststoff- &amp; optimal-check, foto-erkennung und barcode-scanner. nutricheck-android">
-          <h3><a href="https://lauju1909.github.io/NutriCheck-Android/">NutriCheck (Android)</a></h3>
-          <div class="badges"><span class="badge">Android</span><span class="badge">Gesundheit &amp; Alltag</span></div>
+        <article class="card project-card" data-category="Spiele &amp; Mods" data-platforms="Windows,Linux,Android" data-search="mini game sammlung / audio mini games (windows, linux &amp; android) sammlung von über 20 (desktop) bzw. über 60 (android) barrierefreien audio-minispielen für screenreader-nutzer mit 3d-binaural-audio. mini_game_sammlungv1.0">
+          <h3><a href="https://lauju1909.github.io/Mini_Game_Sammlungv1.0/">Mini Game Sammlung / Audio Mini Games (Windows, Linux &amp; Android)</a></h3>
+          <div class="badges"><span class="badge">Windows</span><span class="badge">Linux</span><span class="badge">Android</span><span class="badge">Spiele &amp; Mods</span></div>
+          <p>Sammlung von über 20 (Desktop) bzw. über 60 (Android) barrierefreien Audio-Minispielen für Screenreader-Nutzer mit 3D-Binaural-Audio.</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="https://lauju1909.github.io/Mini_Game_Sammlungv1.0/">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn js-latest-dl" data-repo="Mini_Game_Sammlungv1.0" data-keywords="[&quot;Mini_Game_Sammlung&quot;, &quot;.exe&quot;]" href="https://github.com/Lauju1909/Mini_Game_Sammlungv1.0/releases/latest">💻 Windows</a><a class="btn btn-linux" href="https://lauju1909.github.io/Mini_Game_Sammlungv1.0/#linux-install">🐧 Linux</a><a class="btn btn-android js-latest-dl" data-repo="Mini_Game_Sammlung_Android" data-keywords="[&quot;Audio_Mini_Games&quot;, &quot;app-release.apk&quot;]" href="https://github.com/Lauju1909/Mini_Game_Sammlung_Android/releases/latest">📱 Android</a><a class="btn" href="https://github.com/Lauju1909/Mini_Game_Sammlungv1.0">🐙 GitHub</a>
+          </div>
+        </article>
+        <article class="card project-card" data-category="Gesundheit &amp; Alltag" data-platforms="Android,Linux" data-search="nutricheck (android &amp; linux via waydroid) barrierefreie, 100 % kostenlose android-ernährungs-app mit zutaten-prüfung, ballaststoff- &amp; optimal-check, foto-erkennung und barcode-scanner. nutricheck-android">
+          <h3><a href="https://lauju1909.github.io/NutriCheck-Android/">NutriCheck (Android &amp; Linux via Waydroid)</a></h3>
+          <div class="badges"><span class="badge">Android</span><span class="badge">Linux</span><span class="badge">Gesundheit &amp; Alltag</span></div>
           <p>Barrierefreie, 100 % kostenlose Android-Ernährungs-App mit Zutaten-Prüfung, Ballaststoff- &amp; Optimal-Check, Foto-Erkennung und Barcode-Scanner.</p>
-          <p class="version-line" data-repo-ver="NutriCheck-Android" style="font-size:0.9rem; color:var(--muted);"></p>
           <div class="btn-row">
-            <a class="btn btn-primary" href="https://lauju1909.github.io/NutriCheck-Android/">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn js-latest-dl" data-repo="NutriCheck-Android" href="https://github.com/Lauju1909/NutriCheck-Android/releases/latest">⬇ Neueste Version</a><a class="btn btn-android" href="https://lauju1909.github.io/fdroid-repo/">📱 F-Droid</a><a class="btn" href="https://github.com/Lauju1909/NutriCheck-Android">🐙 GitHub</a>
+            <a class="btn btn-primary" href="https://lauju1909.github.io/NutriCheck-Android/">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn btn-android js-latest-dl" data-repo="NutriCheck-Android" data-keywords="[&quot;NutriCheck&quot;]" href="https://github.com/Lauju1909/NutriCheck-Android/releases/latest">📱 Android</a><a class="btn" href="https://github.com/Lauju1909/NutriCheck-Android">🐙 GitHub</a>
           </div>
         </article>
-        <article class="card project-card" data-category="Finanzen &amp; Alltag" data-platforms="Android" data-search="klardaten – daten-manager (android) barrierefreier daten-manager für android: mobile daten, roaming, wlan, vertrags-vorlagen, gigadepot/daten-mitnahme und verbrauch pro app. klardaten-android">
-          <h3><a href="https://lauju1909.github.io/KlarDaten-Android/">KlarDaten – Daten-Manager (Android)</a></h3>
-          <div class="badges"><span class="badge">Android</span><span class="badge">Finanzen &amp; Alltag</span></div>
+        <article class="card project-card" data-category="Finanzen &amp; Alltag" data-platforms="Android,Linux" data-search="klardaten – daten-manager (android &amp; linux via waydroid) barrierefreier daten-manager für android: mobile daten, roaming, wlan, vertrags-vorlagen, gigadepot/daten-mitnahme und verbrauch pro app. klardaten-android">
+          <h3><a href="https://lauju1909.github.io/KlarDaten-Android/">KlarDaten – Daten-Manager (Android &amp; Linux via Waydroid)</a></h3>
+          <div class="badges"><span class="badge">Android</span><span class="badge">Linux</span><span class="badge">Finanzen &amp; Alltag</span></div>
           <p>Barrierefreier Daten-Manager für Android: Mobile Daten, Roaming, WLAN, Vertrags-Vorlagen, GigaDepot/Daten-Mitnahme und Verbrauch pro App.</p>
-          <p class="version-line" data-repo-ver="KlarDaten-Android" style="font-size:0.9rem; color:var(--muted);"></p>
           <div class="btn-row">
-            <a class="btn btn-primary" href="https://lauju1909.github.io/KlarDaten-Android/">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn js-latest-dl" data-repo="KlarDaten-Android" href="https://github.com/Lauju1909/KlarDaten-Android/releases/latest">⬇ Neueste Version</a><a class="btn btn-android" href="https://lauju1909.github.io/fdroid-repo/">📱 F-Droid</a><a class="btn" href="https://github.com/Lauju1909/KlarDaten-Android">🐙 GitHub</a>
+            <a class="btn btn-primary" href="https://lauju1909.github.io/KlarDaten-Android/">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn btn-android js-latest-dl" data-repo="KlarDaten-Android" data-keywords="[&quot;KlarDaten&quot;]" href="https://github.com/Lauju1909/KlarDaten-Android/releases/latest">📱 Android</a><a class="btn" href="https://github.com/Lauju1909/KlarDaten-Android">🐙 GitHub</a>
           </div>
         </article>
-        <article class="card project-card" data-category="Gesundheit &amp; Alltag" data-platforms="Android" data-search="barrierefreier schrittzähler (android) barrierefreier schrittzähler für android mit talkback-optimierung, tageszielen und verlaufsansicht. barrierefreierschrittzaehler-android">
-          <h3><a href="https://lauju1909.github.io/BarrierefreierSchrittzaehler-Android/">Barrierefreier Schrittzähler (Android)</a></h3>
-          <div class="badges"><span class="badge">Android</span><span class="badge">Gesundheit &amp; Alltag</span></div>
+        <article class="card project-card" data-category="Finanzen &amp; Alltag" data-platforms="Android,Linux" data-search="lwl speiseplan (android &amp; linux via waydroid) barrierefreie android-app für die lwl mensa-speisepläne (soest) – ohne anmeldung und talkback-optimiert. lwl-speiseplan-android">
+          <h3><a href="https://lauju1909.github.io/LWL-Speiseplan-Android/">LWL Speiseplan (Android &amp; Linux via Waydroid)</a></h3>
+          <div class="badges"><span class="badge">Android</span><span class="badge">Linux</span><span class="badge">Finanzen &amp; Alltag</span></div>
+          <p>Barrierefreie Android-App für die LWL Mensa-Speisepläne (Soest) – ohne Anmeldung und TalkBack-optimiert.</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="https://lauju1909.github.io/LWL-Speiseplan-Android/">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn btn-android js-latest-dl" data-repo="LWL-Speiseplan-Android" data-keywords="[&quot;LWL_Speiseplan.apk&quot;]" href="https://github.com/Lauju1909/LWL-Speiseplan-Android/releases/latest">📱 Android</a><a class="btn" href="https://github.com/Lauju1909/LWL-Speiseplan-Android">🐙 GitHub</a>
+          </div>
+        </article>
+        <article class="card project-card" data-category="Gesundheit &amp; Alltag" data-platforms="Android,Linux" data-search="barrierefreier schrittzähler (android &amp; linux via waydroid) barrierefreier schrittzähler für android mit talkback-optimierung, tageszielen und verlaufsansicht. barrierefreierschrittzaehler-android">
+          <h3><a href="https://lauju1909.github.io/BarrierefreierSchrittzaehler-Android/">Barrierefreier Schrittzähler (Android &amp; Linux via Waydroid)</a></h3>
+          <div class="badges"><span class="badge">Android</span><span class="badge">Linux</span><span class="badge">Gesundheit &amp; Alltag</span></div>
           <p>Barrierefreier Schrittzähler für Android mit TalkBack-Optimierung, Tageszielen und Verlaufsansicht.</p>
-          <p class="version-line" data-repo-ver="BarrierefreierSchrittzaehler-Android" style="font-size:0.9rem; color:var(--muted);"></p>
           <div class="btn-row">
-            <a class="btn btn-primary" href="https://lauju1909.github.io/BarrierefreierSchrittzaehler-Android/">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn js-latest-dl" data-repo="BarrierefreierSchrittzaehler-Android" href="https://github.com/Lauju1909/BarrierefreierSchrittzaehler-Android/releases/latest">⬇ Neueste Version</a><a class="btn btn-android" href="https://lauju1909.github.io/fdroid-repo/">📱 F-Droid</a><a class="btn" href="https://github.com/Lauju1909/BarrierefreierSchrittzaehler-Android">🐙 GitHub</a>
+            <a class="btn btn-primary" href="https://lauju1909.github.io/BarrierefreierSchrittzaehler-Android/">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn btn-android js-latest-dl" data-repo="BarrierefreierSchrittzaehler-Android" data-keywords="[&quot;Schrittzaehler_Barrierefrei_Release.apk&quot;]" href="https://github.com/Lauju1909/BarrierefreierSchrittzaehler-Android/releases/latest">📱 Android</a><a class="btn" href="https://github.com/Lauju1909/BarrierefreierSchrittzaehler-Android">🐙 GitHub</a>
           </div>
         </article>
-        <article class="card project-card" data-category="Büro &amp; Werkzeuge" data-platforms="Android" data-search="barrierefreier dokumenten-betrachter (android) barrierefreier dokumenten-betrachter (odt, docx, pdf, ods, excel &amp; text) für android mit talkback-fokus. barrierefreierdokumentenbetrachter-android">
-          <h3><a href="https://lauju1909.github.io/BarrierefreierDokumentenBetrachter-Android/">Barrierefreier Dokumenten-Betrachter (Android)</a></h3>
-          <div class="badges"><span class="badge">Android</span><span class="badge">Büro &amp; Werkzeuge</span></div>
+        <article class="card project-card" data-category="Büro &amp; Werkzeuge" data-platforms="Android,Linux" data-search="barrierefreier dokumenten-betrachter (android &amp; linux via waydroid) barrierefreier dokumenten-betrachter (odt, docx, pdf, ods, excel &amp; text) für android mit talkback-fokus. barrierefreierdokumentenbetrachter-android">
+          <h3><a href="https://lauju1909.github.io/BarrierefreierDokumentenBetrachter-Android/">Barrierefreier Dokumenten-Betrachter (Android &amp; Linux via Waydroid)</a></h3>
+          <div class="badges"><span class="badge">Android</span><span class="badge">Linux</span><span class="badge">Büro &amp; Werkzeuge</span></div>
           <p>Barrierefreier Dokumenten-Betrachter (ODT, DOCX, PDF, ODS, Excel &amp; Text) für Android mit TalkBack-Fokus.</p>
-          <p class="version-line" data-repo-ver="BarrierefreierDokumentenBetrachter-Android" style="font-size:0.9rem; color:var(--muted);"></p>
           <div class="btn-row">
-            <a class="btn btn-primary" href="https://lauju1909.github.io/BarrierefreierDokumentenBetrachter-Android/">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn js-latest-dl" data-repo="BarrierefreierDokumentenBetrachter-Android" href="https://github.com/Lauju1909/BarrierefreierDokumentenBetrachter-Android/releases/latest">⬇ Neueste Version</a><a class="btn btn-android" href="https://lauju1909.github.io/fdroid-repo/">📱 F-Droid</a><a class="btn" href="https://github.com/Lauju1909/BarrierefreierDokumentenBetrachter-Android">🐙 GitHub</a>
+            <a class="btn btn-primary" href="https://lauju1909.github.io/BarrierefreierDokumentenBetrachter-Android/">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn btn-android js-latest-dl" data-repo="BarrierefreierDokumentenBetrachter-Android" data-keywords="[&quot;Dokumenten_Betrachter&quot;, &quot;app-release.apk&quot;]" href="https://github.com/Lauju1909/BarrierefreierDokumentenBetrachter-Android/releases/latest">📱 Android</a><a class="btn" href="https://github.com/Lauju1909/BarrierefreierDokumentenBetrachter-Android">🐙 GitHub</a>
           </div>
         </article>
-        <article class="card project-card" data-category="Schule &amp; Bildung" data-platforms="Windows,Linux,Web,Android-Partner" data-search="vokabelstar (windows, linux &amp; web) barrierefreier vokabeltrainer im duolingo-stil für windows und linux (nvda-optimiert) – inklusive direkter web-variante. vokabelstar">
-          <h3><a href="https://lauju1909.github.io/VokabelStar/">VokabelStar (Windows, Linux &amp; Web)</a></h3>
-          <div class="badges"><span class="badge">Windows</span><span class="badge">Linux</span><span class="badge">Web</span><span class="badge">Android-Partner</span><span class="badge">Schule &amp; Bildung</span></div>
-          <p>Barrierefreier Vokabeltrainer im Duolingo-Stil für Windows und Linux (NVDA-optimiert) – inklusive direkter Web-Variante.</p>
-          <p class="version-line" data-repo-ver="VokabelStar" style="font-size:0.9rem; color:var(--muted);"></p>
+        <article class="card project-card" data-category="Schule &amp; Bildung" data-platforms="Android,Linux,Web" data-search="bfw vokabel-verwaltung / wirtschaftsenglisch (android, linux &amp; web) barrierefreie android-app zum lernen und verwalten von wirtschaftsenglisch-vokabeln (bfw) – mit web-variante im browser. bfw-wirtschaftsenglisch-android">
+          <h3><a href="https://lauju1909.github.io/BFW-Wirtschaftsenglisch-Android/">BFW Vokabel-Verwaltung / Wirtschaftsenglisch (Android, Linux &amp; Web)</a></h3>
+          <div class="badges"><span class="badge">Android</span><span class="badge">Linux</span><span class="badge">Web</span><span class="badge">Schule &amp; Bildung</span></div>
+          <p>Barrierefreie Android-App zum Lernen und Verwalten von Wirtschaftsenglisch-Vokabeln (BFW) – mit Web-Variante im Browser.</p>
           <div class="btn-row">
-            <a class="btn btn-primary" href="https://lauju1909.github.io/VokabelStar/">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn js-latest-dl" data-repo="VokabelStar" href="https://github.com/Lauju1909/VokabelStar/releases/latest">⬇ Neueste Version</a><a class="btn btn-web" href="https://lauju1909.github.io/vokabel-web/vokabelstar.html">🌐 Web-Variante</a><a class="btn btn-android" href="https://lauju1909.github.io/VokabelStar-Android/">📱 Android-Version</a><a class="btn" href="https://github.com/Lauju1909/VokabelStar">🐙 GitHub</a>
+            <a class="btn btn-primary" href="https://lauju1909.github.io/BFW-Wirtschaftsenglisch-Android/">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn btn-android js-latest-dl" data-repo="BFW-Wirtschaftsenglisch-Android" data-keywords="[&quot;BFW_Vokabel_Verwaltung&quot;, &quot;app-release.apk&quot;]" href="https://github.com/Lauju1909/BFW-Wirtschaftsenglisch-Android/releases/latest">📱 Android</a><a class="btn btn-web" href="https://lauju1909.github.io/vokabel-web/">🌐 Web</a><a class="btn" href="https://github.com/Lauju1909/BFW-Wirtschaftsenglisch-Android">🐙 GitHub</a>
           </div>
         </article>
-        <article class="card project-card" data-category="Schule &amp; Bildung" data-platforms="Android,Web,Windows-Partner" data-search="vokabelstar (android) barrierefreier vokabeltrainer wie duolingo für android – talkback-optimiert, offline-lernen und universal-import. vokabelstar-android">
-          <h3><a href="https://lauju1909.github.io/VokabelStar-Android/">VokabelStar (Android)</a></h3>
-          <div class="badges"><span class="badge">Android</span><span class="badge">Web</span><span class="badge">Windows-Partner</span><span class="badge">Schule &amp; Bildung</span></div>
-          <p>Barrierefreier Vokabeltrainer wie Duolingo für Android – TalkBack-optimiert, Offline-Lernen und Universal-Import.</p>
-          <p class="version-line" data-repo-ver="VokabelStar-Android" style="font-size:0.9rem; color:var(--muted);"></p>
+        <article class="card project-card" data-category="Schule &amp; Bildung" data-platforms="Windows,Linux,Web" data-search="vokabelapp (lehrer-, schüler- &amp; trainer-suite – windows, linux &amp; web) barrierefreies vokabeltrainer-paket mit separatem lehrer-, schüler- und trainerprogramm (nvda/tolk-unterstützung) sowie web-variante. vokabelapp">
+          <h3><a href="https://lauju1909.github.io/vokabelapp/">Vokabelapp (Lehrer-, Schüler- &amp; Trainer-Suite – Windows, Linux &amp; Web)</a></h3>
+          <div class="badges"><span class="badge">Windows</span><span class="badge">Linux</span><span class="badge">Web</span><span class="badge">Schule &amp; Bildung</span></div>
+          <p>Barrierefreies Vokabeltrainer-Paket mit separatem Lehrer-, Schüler- und Trainerprogramm (NVDA/Tolk-Unterstützung) sowie Web-Variante.</p>
           <div class="btn-row">
-            <a class="btn btn-primary" href="https://lauju1909.github.io/VokabelStar-Android/">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn js-latest-dl" data-repo="VokabelStar-Android" href="https://github.com/Lauju1909/VokabelStar-Android/releases/latest">⬇ Neueste Version</a><a class="btn btn-web" href="https://lauju1909.github.io/vokabel-web/vokabelstar.html">🌐 Web-Variante</a><a class="btn btn-android" href="https://lauju1909.github.io/fdroid-repo/">📱 F-Droid</a><a class="btn" href="https://github.com/Lauju1909/VokabelStar-Android">🐙 GitHub</a>
+            <a class="btn btn-primary" href="https://lauju1909.github.io/vokabelapp/">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn js-latest-dl" data-repo="vokabelapp" data-keywords="[&quot;vokabeltrainer.exe&quot;, &quot;lehrer.exe&quot;, &quot;schueler.exe&quot;]" href="https://github.com/Lauju1909/vokabelapp/releases/latest">💻 Windows</a><a class="btn btn-linux" href="https://lauju1909.github.io/vokabelapp/#linux-install">🐧 Linux</a><a class="btn btn-web" href="https://lauju1909.github.io/vokabel-web/">🌐 Web</a><a class="btn" href="https://github.com/Lauju1909/vokabelapp">🐙 GitHub</a>
           </div>
         </article>
-        <article class="card project-card" data-category="Schule &amp; Bildung" data-platforms="Windows,Linux,Web,Android-Partner" data-search="lernplatform (windows, linux &amp; web) barrierefreier schriftlicher vokabel- und begriffstrainer für windows &amp; linux (pyqt6, nvda-optimiert) mit web-variante. lernplatform">
-          <h3><a href="https://lauju1909.github.io/Lernplatform/">Lernplatform (Windows, Linux &amp; Web)</a></h3>
-          <div class="badges"><span class="badge">Windows</span><span class="badge">Linux</span><span class="badge">Web</span><span class="badge">Android-Partner</span><span class="badge">Schule &amp; Bildung</span></div>
-          <p>Barrierefreier schriftlicher Vokabel- und Begriffstrainer für Windows &amp; Linux (PyQt6, NVDA-optimiert) mit Web-Variante.</p>
-          <p class="version-line" data-repo-ver="Lernplatform" style="font-size:0.9rem; color:var(--muted);"></p>
+        <article class="card project-card" data-category="Schule &amp; Bildung" data-platforms="Web,Windows,Linux,Android" data-search="vokabel-web – lernportal (web-app für windows, linux &amp; android) zentrale barrierefreie web-variante für vokabelstar, lernplattform, vokabelmeister und bfw-wirtschaftsenglisch – läuft auf jedem system im browser. vokabel-web">
+          <h3><a href="https://lauju1909.github.io/vokabel-web/projekt.html">Vokabel-Web – Lernportal (Web-App für Windows, Linux &amp; Android)</a></h3>
+          <div class="badges"><span class="badge">Web</span><span class="badge">Windows</span><span class="badge">Linux</span><span class="badge">Android</span><span class="badge">Schule &amp; Bildung</span></div>
+          <p>Zentrale barrierefreie Web-Variante für VokabelStar, Lernplattform, Vokabelmeister und BFW-Wirtschaftsenglisch – läuft auf jedem System im Browser.</p>
           <div class="btn-row">
-            <a class="btn btn-primary" href="https://lauju1909.github.io/Lernplatform/">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn js-latest-dl" data-repo="Lernplatform" href="https://github.com/Lauju1909/Lernplatform/releases/latest">⬇ Neueste Version</a><a class="btn btn-web" href="https://lauju1909.github.io/vokabel-web/lernplattform.html">🌐 Web-Variante</a><a class="btn btn-android" href="https://lauju1909.github.io/Lernplatform-Android/">📱 Android-Version</a><a class="btn" href="https://github.com/Lauju1909/Lernplatform">🐙 GitHub</a>
+            <a class="btn btn-primary" href="https://lauju1909.github.io/vokabel-web/projekt.html">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn js-latest-dl" data-repo="VokabelStar" data-keywords="[&quot;VokabelStar.exe&quot;]" href="https://github.com/Lauju1909/VokabelStar/releases/latest">💻 Windows</a><a class="btn btn-linux js-latest-dl" data-repo="VokabelStar" data-keywords="[&quot;VokabelStar-Linux&quot;]" href="https://github.com/Lauju1909/VokabelStar/releases/latest">🐧 Linux</a><a class="btn btn-android js-latest-dl" data-repo="VokabelStar-Android" data-keywords="[&quot;VokabelStar&quot;, &quot;app-release.apk&quot;]" href="https://github.com/Lauju1909/VokabelStar-Android/releases/latest">📱 Android</a><a class="btn btn-web" href="https://lauju1909.github.io/vokabel-web/">🌐 Web</a><a class="btn" href="https://github.com/Lauju1909/vokabel-web">🐙 GitHub</a>
           </div>
         </article>
-        <article class="card project-card" data-category="Schule &amp; Bildung" data-platforms="Android,Web,Windows-Partner" data-search="lernplatform (android) barrierefreier schriftlicher vokabel- und begriffstrainer für android (talkback-optimiert) mit web-variante. lernplatform-android">
-          <h3><a href="https://lauju1909.github.io/Lernplatform-Android/">Lernplatform (Android)</a></h3>
-          <div class="badges"><span class="badge">Android</span><span class="badge">Web</span><span class="badge">Windows-Partner</span><span class="badge">Schule &amp; Bildung</span></div>
-          <p>Barrierefreier schriftlicher Vokabel- und Begriffstrainer für Android (TalkBack-optimiert) mit Web-Variante.</p>
-          <p class="version-line" data-repo-ver="Lernplatform-Android" style="font-size:0.9rem; color:var(--muted);"></p>
+        <article class="card project-card" data-category="Spiele &amp; Mods" data-platforms="Windows,Linux" data-search="gameforge companion (windows &amp; linux) barrierefreier desktop-begleiter für spiele &amp; mods (electron-app) mit changelog- und fehler-postfach-integration. gameforge-companion">
+          <h3><a href="https://lauju1909.github.io/gameforge-companion/">GameForge Companion (Windows &amp; Linux)</a></h3>
+          <div class="badges"><span class="badge">Windows</span><span class="badge">Linux</span><span class="badge">Spiele &amp; Mods</span></div>
+          <p>Barrierefreier Desktop-Begleiter für Spiele &amp; Mods (Electron-App) mit Changelog- und Fehler-Postfach-Integration.</p>
           <div class="btn-row">
-            <a class="btn btn-primary" href="https://lauju1909.github.io/Lernplatform-Android/">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn js-latest-dl" data-repo="Lernplatform-Android" href="https://github.com/Lauju1909/Lernplatform-Android/releases/latest">⬇ Neueste Version</a><a class="btn btn-web" href="https://lauju1909.github.io/vokabel-web/lernplattform.html">🌐 Web-Variante</a><a class="btn btn-android" href="https://lauju1909.github.io/fdroid-repo/">📱 F-Droid</a><a class="btn" href="https://github.com/Lauju1909/Lernplatform-Android">🐙 GitHub</a>
+            <a class="btn btn-primary" href="https://lauju1909.github.io/gameforge-companion/">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn js-latest-dl" data-repo="gameforge-companion" data-keywords="[&quot;GameForge-Companion&quot;, &quot;.exe&quot;]" href="https://github.com/Lauju1909/gameforge-companion/releases/latest">💻 Windows</a><a class="btn btn-linux" href="https://lauju1909.github.io/gameforge-companion/#linux-install">🐧 Linux</a><a class="btn" href="https://github.com/Lauju1909/gameforge-companion">🐙 GitHub</a>
           </div>
         </article>
-        <article class="card project-card" data-category="Schule &amp; Bildung" data-platforms="Android,Web" data-search="bfw vokabel-verwaltung / wirtschaftsenglisch (android) barrierefreie android-app zum lernen und verwalten von wirtschaftsenglisch-vokabeln (bfw) – mit web-portal-anbindung. bfw-wirtschaftsenglisch-android">
-          <h3><a href="https://lauju1909.github.io/BFW-Wirtschaftsenglisch-Android/">BFW Vokabel-Verwaltung / Wirtschaftsenglisch (Android)</a></h3>
-          <div class="badges"><span class="badge">Android</span><span class="badge">Web</span><span class="badge">Schule &amp; Bildung</span></div>
-          <p>Barrierefreie Android-App zum Lernen und Verwalten von Wirtschaftsenglisch-Vokabeln (BFW) – mit Web-Portal-Anbindung.</p>
-          <p class="version-line" data-repo-ver="BFW-Wirtschaftsenglisch-Android" style="font-size:0.9rem; color:var(--muted);"></p>
-          <div class="btn-row">
-            <a class="btn btn-primary" href="https://lauju1909.github.io/BFW-Wirtschaftsenglisch-Android/">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn js-latest-dl" data-repo="BFW-Wirtschaftsenglisch-Android" href="https://github.com/Lauju1909/BFW-Wirtschaftsenglisch-Android/releases/latest">⬇ Neueste Version</a><a class="btn btn-web" href="https://lauju1909.github.io/vokabel-web/">🌐 Web-Variante</a><a class="btn btn-android" href="https://lauju1909.github.io/fdroid-repo/">📱 F-Droid</a><a class="btn" href="https://github.com/Lauju1909/BFW-Wirtschaftsenglisch-Android">🐙 GitHub</a>
-          </div>
-        </article>
-        <article class="card project-card" data-category="Schule &amp; Bildung" data-platforms="Windows,Web" data-search="vokabelapp (lehrer-, schüler- &amp; trainer-suite für windows) barrierefreies windows-vokabeltrainer-paket mit separatem lehrer-, schüler- und trainerprogramm (nvda/tolk-unterstützung). vokabelapp">
-          <h3><a href="https://lauju1909.github.io/vokabelapp/">Vokabelapp (Lehrer-, Schüler- &amp; Trainer-Suite für Windows)</a></h3>
-          <div class="badges"><span class="badge">Windows</span><span class="badge">Web</span><span class="badge">Schule &amp; Bildung</span></div>
-          <p>Barrierefreies Windows-Vokabeltrainer-Paket mit separatem Lehrer-, Schüler- und Trainerprogramm (NVDA/Tolk-Unterstützung).</p>
-          <p class="version-line" data-repo-ver="vokabelapp" style="font-size:0.9rem; color:var(--muted);"></p>
-          <div class="btn-row">
-            <a class="btn btn-primary" href="https://lauju1909.github.io/vokabelapp/">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn js-latest-dl" data-repo="vokabelapp" href="https://github.com/Lauju1909/vokabelapp/releases/latest">⬇ Neueste Version</a><a class="btn btn-web" href="https://lauju1909.github.io/vokabel-web/">🌐 Web-Variante</a><a class="btn" href="https://github.com/Lauju1909/vokabelapp">🐙 GitHub</a>
-          </div>
-        </article>
-        <article class="card project-card" data-category="Schule &amp; Bildung" data-platforms="Web,Android-Partner,Windows-Partner" data-search="vokabel-web – lernportal (web-app) zentrale barrierefreie web-variante für vokabelstar, lernplattform, vokabelmeister und bfw-wirtschaftsenglisch – direkt im browser nutzbar. vokabel-web">
-          <h3><a href="https://lauju1909.github.io/vokabel-web/projekt.html">Vokabel-Web – Lernportal (Web-App)</a></h3>
-          <div class="badges"><span class="badge">Web</span><span class="badge">Android-Partner</span><span class="badge">Windows-Partner</span><span class="badge">Schule &amp; Bildung</span></div>
-          <p>Zentrale barrierefreie Web-Variante für VokabelStar, Lernplattform, Vokabelmeister und BFW-Wirtschaftsenglisch – direkt im Browser nutzbar.</p>
-          <p class="version-line" data-repo-ver="vokabel-web" style="font-size:0.9rem; color:var(--muted);"></p>
-          <div class="btn-row">
-            <a class="btn btn-primary" href="https://lauju1909.github.io/vokabel-web/projekt.html">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn btn-web" href="https://lauju1909.github.io/vokabel-web/">🌐 Web-Variante</a><a class="btn btn-android" href="https://lauju1909.github.io/VokabelStar-Android/">📱 Android-Version</a><a class="btn" href="https://github.com/Lauju1909/vokabel-web">🐙 GitHub</a>
-          </div>
-        </article>
-        <article class="card project-card" data-category="Spiele &amp; Mods" data-platforms="Windows,Android-Partner" data-search="audio studio tycoon (windows) 100 % barrierefreie spieleentwickler-simulation für blinde und sehbehinderte spieler unter windows (mit audio-feedback &amp; screenreader-unterstützung). audio-studio-tycoon">
-          <h3><a href="https://lauju1909.github.io/Audio-Studio-Tycoon/">Audio Studio Tycoon (Windows)</a></h3>
-          <div class="badges"><span class="badge">Windows</span><span class="badge">Android-Partner</span><span class="badge">Spiele &amp; Mods</span></div>
-          <p>100 % barrierefreie Spieleentwickler-Simulation für blinde und sehbehinderte Spieler unter Windows (mit Audio-Feedback &amp; Screenreader-Unterstützung).</p>
-          <p class="version-line" data-repo-ver="Audio-Studio-Tycoon" style="font-size:0.9rem; color:var(--muted);"></p>
-          <div class="btn-row">
-            <a class="btn btn-primary" href="https://lauju1909.github.io/Audio-Studio-Tycoon/">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn js-latest-dl" data-repo="Audio-Studio-Tycoon" href="https://github.com/Lauju1909/Audio-Studio-Tycoon/releases/latest">⬇ Neueste Version</a><a class="btn btn-android" href="https://lauju1909.github.io/Audio-Studio-Tycoon-Android/">📱 Android-Version</a><a class="btn" href="https://github.com/Lauju1909/Audio-Studio-Tycoon">🐙 GitHub</a>
-          </div>
-        </article>
-        <article class="card project-card" data-category="Spiele &amp; Mods" data-platforms="Android,Windows-Partner" data-search="audio studio tycoon (android) vollständig barrierefreie spieleentwickler-simulation für android (talkback-optimiert). audio-studio-tycoon-android">
-          <h3><a href="https://lauju1909.github.io/Audio-Studio-Tycoon-Android/">Audio Studio Tycoon (Android)</a></h3>
-          <div class="badges"><span class="badge">Android</span><span class="badge">Windows-Partner</span><span class="badge">Spiele &amp; Mods</span></div>
-          <p>Vollständig barrierefreie Spieleentwickler-Simulation für Android (TalkBack-optimiert).</p>
-          <p class="version-line" data-repo-ver="Audio-Studio-Tycoon-Android" style="font-size:0.9rem; color:var(--muted);"></p>
-          <div class="btn-row">
-            <a class="btn btn-primary" href="https://lauju1909.github.io/Audio-Studio-Tycoon-Android/">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn js-latest-dl" data-repo="Audio-Studio-Tycoon-Android" href="https://github.com/Lauju1909/Audio-Studio-Tycoon-Android/releases/latest">⬇ Neueste Version</a><a class="btn btn-android" href="https://lauju1909.github.io/fdroid-repo/">📱 F-Droid</a><a class="btn" href="https://github.com/Lauju1909/Audio-Studio-Tycoon-Android">🐙 GitHub</a>
-          </div>
-        </article>
-        <article class="card project-card" data-category="Spiele &amp; Mods" data-platforms="Windows,Android-Partner" data-search="mini game sammlung (windows) sammlung von über 20 barrierefreien audio-minispielen für screenreader-nutzer unter windows. mini_game_sammlungv1.0">
-          <h3><a href="https://lauju1909.github.io/Mini_Game_Sammlungv1.0/">Mini Game Sammlung (Windows)</a></h3>
-          <div class="badges"><span class="badge">Windows</span><span class="badge">Android-Partner</span><span class="badge">Spiele &amp; Mods</span></div>
-          <p>Sammlung von über 20 barrierefreien Audio-Minispielen für Screenreader-Nutzer unter Windows.</p>
-          <p class="version-line" data-repo-ver="Mini_Game_Sammlungv1.0" style="font-size:0.9rem; color:var(--muted);"></p>
-          <div class="btn-row">
-            <a class="btn btn-primary" href="https://lauju1909.github.io/Mini_Game_Sammlungv1.0/">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn js-latest-dl" data-repo="Mini_Game_Sammlungv1.0" href="https://github.com/Lauju1909/Mini_Game_Sammlungv1.0/releases/latest">⬇ Neueste Version</a><a class="btn btn-android" href="https://lauju1909.github.io/Mini_Game_Sammlung_Android/">📱 Android-Version</a><a class="btn" href="https://github.com/Lauju1909/Mini_Game_Sammlungv1.0">🐙 GitHub</a>
-          </div>
-        </article>
-        <article class="card project-card" data-category="Spiele &amp; Mods" data-platforms="Android,Windows-Partner" data-search="audio mini games – 60+ spiele (android) über 60 barrierefreie audio-minispiele für android mit talkback-optimierung und 3d-binaural-audio. mini_game_sammlung_android">
-          <h3><a href="https://lauju1909.github.io/Mini_Game_Sammlung_Android/">Audio Mini Games – 60+ Spiele (Android)</a></h3>
-          <div class="badges"><span class="badge">Android</span><span class="badge">Windows-Partner</span><span class="badge">Spiele &amp; Mods</span></div>
-          <p>Über 60 barrierefreie Audio-Minispiele für Android mit TalkBack-Optimierung und 3D-Binaural-Audio.</p>
-          <p class="version-line" data-repo-ver="Mini_Game_Sammlung_Android" style="font-size:0.9rem; color:var(--muted);"></p>
-          <div class="btn-row">
-            <a class="btn btn-primary" href="https://lauju1909.github.io/Mini_Game_Sammlung_Android/">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn js-latest-dl" data-repo="Mini_Game_Sammlung_Android" href="https://github.com/Lauju1909/Mini_Game_Sammlung_Android/releases/latest">⬇ Neueste Version</a><a class="btn btn-android" href="https://lauju1909.github.io/fdroid-repo/">📱 F-Droid</a><a class="btn" href="https://github.com/Lauju1909/Mini_Game_Sammlung_Android">🐙 GitHub</a>
-          </div>
-        </article>
-        <article class="card project-card" data-category="Spiele &amp; Mods" data-platforms="Windows" data-search="gameforge companion (windows) barrierefreier desktop-begleiter für spiele &amp; mods (electron-app) mit update- und fehler-postfach. gameforge-companion">
-          <h3><a href="https://lauju1909.github.io/gameforge-companion/">GameForge Companion (Windows)</a></h3>
-          <div class="badges"><span class="badge">Windows</span><span class="badge">Spiele &amp; Mods</span></div>
-          <p>Barrierefreier Desktop-Begleiter für Spiele &amp; Mods (Electron-App) mit Update- und Fehler-Postfach.</p>
-          <p class="version-line" data-repo-ver="gameforge-companion" style="font-size:0.9rem; color:var(--muted);"></p>
-          <div class="btn-row">
-            <a class="btn btn-primary" href="https://lauju1909.github.io/gameforge-companion/">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn js-latest-dl" data-repo="gameforge-companion" href="https://github.com/Lauju1909/gameforge-companion/releases/latest">⬇ Neueste Version</a><a class="btn" href="https://github.com/Lauju1909/gameforge-companion">🐙 GitHub</a>
-          </div>
-        </article>
-        <article class="card project-card" data-category="Spiele &amp; Mods" data-platforms="Windows" data-search="ck3 ocr support – crusader kings iii mod (de &amp; en) barrierefreiheits-mod für crusader kings iii (1.21+ / deutsch &amp; englisch) für blinde und sehbehinderte spieler. ck3-ocr-upstream-fork">
-          <h3><a href="https://lauju1909.github.io/CK3-OCR-upstream-fork/">CK3 OCR Support – Crusader Kings III Mod (DE &amp; EN)</a></h3>
-          <div class="badges"><span class="badge">Windows</span><span class="badge">Spiele &amp; Mods</span></div>
+        <article class="card project-card" data-category="Spiele &amp; Mods" data-platforms="Windows,Linux" data-search="ck3 ocr support – crusader kings iii mod (windows &amp; linux) barrierefreiheits-mod für crusader kings iii (1.21+ / deutsch &amp; englisch) für blinde und sehbehinderte spieler. ck3-ocr-upstream-fork">
+          <h3><a href="https://lauju1909.github.io/CK3-OCR-upstream-fork/">CK3 OCR Support – Crusader Kings III Mod (Windows &amp; Linux)</a></h3>
+          <div class="badges"><span class="badge">Windows</span><span class="badge">Linux</span><span class="badge">Spiele &amp; Mods</span></div>
           <p>Barrierefreiheits-Mod für Crusader Kings III (1.21+ / Deutsch &amp; Englisch) für blinde und sehbehinderte Spieler.</p>
-          <p class="version-line" data-repo-ver="CK3-OCR-upstream-fork" style="font-size:0.9rem; color:var(--muted);"></p>
           <div class="btn-row">
-            <a class="btn btn-primary" href="https://lauju1909.github.io/CK3-OCR-upstream-fork/">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn js-latest-dl" data-repo="CK3-OCR-upstream-fork" href="https://github.com/Lauju1909/CK3-OCR-upstream-fork/releases/latest">⬇ Neueste Version</a><a class="btn" href="https://github.com/Lauju1909/CK3-OCR-upstream-fork">🐙 GitHub</a>
+            <a class="btn btn-primary" href="https://lauju1909.github.io/CK3-OCR-upstream-fork/">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn js-latest-dl" data-repo="CK3-OCR-upstream-fork" data-keywords="[&quot;CK3-OCR-Support&quot;, &quot;CK3-OCR-AHK-German.exe&quot;]" href="https://github.com/Lauju1909/CK3-OCR-upstream-fork/releases/latest">💻 Windows</a><a class="btn btn-linux js-latest-dl" data-repo="CK3-OCR-upstream-fork" data-keywords="[&quot;CK3-OCR-Support&quot;]" href="https://github.com/Lauju1909/CK3-OCR-upstream-fork/releases/latest">🐧 Linux</a><a class="btn" href="https://github.com/Lauju1909/CK3-OCR-upstream-fork">🐙 GitHub</a>
           </div>
         </article>
-        <article class="card project-card" data-category="Spiele &amp; Mods" data-platforms="Windows" data-search="accessible ck3 (no ocr) – crusader kings iii mod screenreader-barrierefreiheit für crusader kings iii ganz ohne ocr – liest spieltexte direkt aus dem spiel aus. accessible-ck3-no-ocr">
-          <h3><a href="https://lauju1909.github.io/accessible-ck3-no-ocr/">Accessible CK3 (No OCR) – Crusader Kings III Mod</a></h3>
-          <div class="badges"><span class="badge">Windows</span><span class="badge">Spiele &amp; Mods</span></div>
+        <article class="card project-card" data-category="Spiele &amp; Mods" data-platforms="Windows,Linux" data-search="accessible ck3 (no ocr) – crusader kings iii mod (windows &amp; linux) screenreader-barrierefreiheit für crusader kings iii ganz ohne ocr – liest spieltexte direkt aus dem spiel aus. accessible-ck3-no-ocr">
+          <h3><a href="https://lauju1909.github.io/accessible-ck3-no-ocr/">Accessible CK3 (No OCR) – Crusader Kings III Mod (Windows &amp; Linux)</a></h3>
+          <div class="badges"><span class="badge">Windows</span><span class="badge">Linux</span><span class="badge">Spiele &amp; Mods</span></div>
           <p>Screenreader-Barrierefreiheit für Crusader Kings III ganz ohne OCR – liest Spieltexte direkt aus dem Spiel aus.</p>
-          <p class="version-line" data-repo-ver="accessible-ck3-no-ocr" style="font-size:0.9rem; color:var(--muted);"></p>
           <div class="btn-row">
-            <a class="btn btn-primary" href="https://lauju1909.github.io/accessible-ck3-no-ocr/">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn" href="https://github.com/Lauju1909/accessible-ck3-no-ocr">🐙 GitHub</a>
+            <a class="btn btn-primary" href="https://lauju1909.github.io/accessible-ck3-no-ocr/">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn btn-linux" href="https://lauju1909.github.io/accessible-ck3-no-ocr/#linux-install">🐧 Linux</a><a class="btn" href="https://github.com/Lauju1909/accessible-ck3-no-ocr">🐙 GitHub</a>
           </div>
         </article>
-        <article class="card project-card" data-category="Spiele &amp; Mods" data-platforms="Windows" data-search="itemspawneraccess – rimworld mod (windows) barrierefreiheits- und dev-tool-mod für rimworld: gegenstände, ereignisse, fraktionen, genetik, ideologie und mehr per screenreader steuern. itemspawneraccess">
-          <h3><a href="https://lauju1909.github.io/ItemSpawnerAccess/">ItemSpawnerAccess – RimWorld Mod (Windows)</a></h3>
-          <div class="badges"><span class="badge">Windows</span><span class="badge">Spiele &amp; Mods</span></div>
+        <article class="card project-card" data-category="Spiele &amp; Mods" data-platforms="Windows,Linux" data-search="itemspawneraccess – rimworld mod (windows &amp; linux) barrierefreiheits- und dev-tool-mod für rimworld: gegenstände, ereignisse, fraktionen, genetik, ideologie und mehr per screenreader steuern. itemspawneraccess">
+          <h3><a href="https://lauju1909.github.io/ItemSpawnerAccess/">ItemSpawnerAccess – RimWorld Mod (Windows &amp; Linux)</a></h3>
+          <div class="badges"><span class="badge">Windows</span><span class="badge">Linux</span><span class="badge">Spiele &amp; Mods</span></div>
           <p>Barrierefreiheits- und Dev-Tool-Mod für RimWorld: Gegenstände, Ereignisse, Fraktionen, Genetik, Ideologie und mehr per Screenreader steuern.</p>
-          <p class="version-line" data-repo-ver="ItemSpawnerAccess" style="font-size:0.9rem; color:var(--muted);"></p>
           <div class="btn-row">
-            <a class="btn btn-primary" href="https://lauju1909.github.io/ItemSpawnerAccess/">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn js-latest-dl" data-repo="ItemSpawnerAccess" href="https://github.com/Lauju1909/ItemSpawnerAccess/releases/latest">⬇ Neueste Version</a><a class="btn" href="https://github.com/Lauju1909/ItemSpawnerAccess">🐙 GitHub</a>
+            <a class="btn btn-primary" href="https://lauju1909.github.io/ItemSpawnerAccess/">📄 Projekt-Webseite &amp; Anleitung</a><a class="btn js-latest-dl" data-repo="ItemSpawnerAccess" data-keywords="[&quot;ItemSpawnerAccess.dll&quot;]" href="https://github.com/Lauju1909/ItemSpawnerAccess/releases/latest">💻 Windows</a><a class="btn btn-linux js-latest-dl" data-repo="ItemSpawnerAccess" data-keywords="[&quot;ItemSpawnerAccess.dll&quot;]" href="https://github.com/Lauju1909/ItemSpawnerAccess/releases/latest">🐧 Linux</a><a class="btn" href="https://github.com/Lauju1909/ItemSpawnerAccess">🐙 GitHub</a>
           </div>
         </article>
     </section>
@@ -469,19 +404,26 @@ footer.site-footer {
     platFilter.addEventListener("change", applyFilter);
     catFilter.addEventListener("change", applyFilter);
 
-    // Live fetch latest release version & direct download URL (cached in sessionStorage)
-    document.querySelectorAll(".js-latest-dl").forEach(btn => {
-      const repo = btn.dataset.repo;
+    const dlBtns = Array.from(document.querySelectorAll(".js-latest-dl"));
+    const uniqueRepos = [...new Set(dlBtns.map(b => b.dataset.repo))];
+    uniqueRepos.forEach(repo => {
       const cacheKey = "lauju_rel_" + repo;
       const applyRel = (rel) => {
         if (!rel || !rel.tag_name) return;
-        const vEl = document.querySelector('[data-repo-ver="' + repo + '"]');
-        if (vEl) vEl.textContent = "Aktuelle Version: " + rel.tag_name;
-        if (rel.assets && rel.assets.length > 0) {
-          const mainAsset = rel.assets.find(a => !a.name.endsWith(".sha256") && a.name !== "app-release.apk") || rel.assets[0];
-          btn.href = mainAsset.browser_download_url;
-          btn.textContent = "⬇ Download (" + rel.tag_name + ")";
-        }
+        const assets = rel.assets || [];
+        dlBtns.filter(b => b.dataset.repo === repo).forEach(btn => {
+          const kws = JSON.parse(btn.dataset.keywords || "[]");
+          let best = null;
+          for (const kw of kws) {
+            best = assets.find(a => a.name.includes(kw));
+            if (best) break;
+          }
+          if (!best && assets.length > 0) best = assets[0];
+          if (best) {
+            btn.href = best.browser_download_url;
+            btn.textContent = btn.textContent + " (" + rel.tag_name + ")";
+          }
+        });
       };
       try {
         const cached = sessionStorage.getItem(cacheKey);
